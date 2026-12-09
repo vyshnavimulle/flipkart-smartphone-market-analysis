@@ -108,4 +108,4 @@ Run the cells from top to bottom (**Kernel → Restart & Run All**). The scrapin
 Add Apple and other websites, track prices over time, and add sales data to measure real demand.
 
 ## Author
-`Mulle Vyshnavi` | Innomatics Research Labs | LinkedIn: `https://www.linkedin.com/in/vyshnavi-mulle/`
+Mulle Vyshnavi | Innomatics Research Labs | LinkedIn: https://www.linkedin.com/in/vyshnavi-mulle/
